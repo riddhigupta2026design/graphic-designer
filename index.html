@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Riddhi Gupta Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Gaegu:wght@700&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Outfit',system-ui,sans-serif;color:#2B2B2B;background:#F7F4EE}
+[id]{scroll-margin-top:72px}
+a{color:#2B2B2B;text-decoration:none}
+a:hover{color:#7E3166}
+a:focus-visible,button:focus-visible{outline:2px solid #2B2B2B;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideUp{from{transform:translateY(70px)}to{transform:none}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes spark{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.pop{animation:pop 1s cubic-bezier(.2,.7,.2,1) .25s both}
+.slideup{animation:slideUp 1s cubic-bezier(.2,.7,.2,1) .15s both}
+.burst line{animation:spark .5s ease-out both;transform-box:fill-box;transform-origin:left center}
+.burst line:nth-child(1){animation-delay:1s}
+.burst line:nth-child(2){animation-delay:1.12s}
+.burst line:nth-child(3){animation-delay:1.24s}
+.marquee-track{display:flex;width:max-content;animation:marquee 36s linear infinite}
+.marquee-band:hover .marquee-track{animation-play-state:paused}
+@supports (animation-timeline: view()){
+.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+.navlink{position:relative;display:inline-block;padding:6px 0}
+.navlink::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:#7E3166;transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.navlink:hover::after,.navlink:focus-visible::after{transform:scaleX(1)}
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(43,43,43,.18);color:#F7F4EE}
+.tile{display:block;position:relative;width:100%;aspect-ratio:4/3;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .35s ease,box-shadow .35s ease}
+.tile:hover{transform:translateY(-6px);box-shadow:0 18px 32px rgba(74,58,71,.22)}
+.tile img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img,.tile:focus-visible img{transform:scale(1.06)}
+.tile .view{position:absolute;right:16px;bottom:16px;background:#FFFFFF;color:#2B2B2B;border-radius:999px;padding:8px 18px;font-size:14px;font-weight:500;opacity:0;transform:translateY(8px);transition:opacity .3s ease,transform .3s ease}
+.tile:hover .view,.tile:focus-visible .view{opacity:1;transform:none}
+@media (hover:none){.tile .view{opacity:1;transform:none}}
+.chip{transition:background .2s ease,color .2s ease}
+.chip:hover{background:#FFFFFF;color:#2B2B2B}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto}
+*{animation:none!important;transition:none!important}
+}
+.modal-backdrop{position:fixed;inset:0;z-index:50;box-sizing:border-box;padding:24px;display:flex;align-items:center;justify-content:center;animation:fadeIn .25s ease both}
+.modal-panel{position:relative;max-width:min(980px,100%);display:flex;flex-direction:column;align-items:center;gap:16px;animation:pop .3s ease both}
+</style>
+</head>
+<body>
+<div style="background: #F7F4EE; color: #2B2B2B; display: flex; flex-direction: column; width: 100%; overflow-x: clip">
+
+<header style="position: sticky; top: 0; z-index: 20; display: flex; justify-content: center; background: rgba(247, 244, 238, 0.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px)">
+<div style="width: 100%; max-width: 1240px; box-sizing: border-box; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 12px 16px; justify-content: space-between; align-items: center">
+<a href="#top" style="font-weight: 700; font-size: 18px; letter-spacing: 0.04em; text-transform: uppercase">Riddhi Gupta</a>
+<nav style="display: flex; gap: 28px; font-size: 16px; font-weight: 500">
+<a class="navlink" href="#work">Work</a>
+<a class="navlink" href="#about">About</a>
+<a class="navlink" href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<div style="background: #F7F4EE; display: flex; flex-direction: column; align-items: center">
+<section id="top" style="width: 100%; max-width: 1240px; box-sizing: border-box; padding: 24px 24px 0; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 32px; padding-bottom: 88px">
+<h1 style="margin: 0; font-weight: 700; font-size: clamp(52px, 7.6vw, 100px); line-height: 0.98; letter-spacing: -0.01em; text-transform: uppercase; color: #C27565"><span class="rise" style="display: block">Graphic</span><span class="rise" style="display: block; padding-left: 0.45em; animation-delay: 0.15s">Designer</span></h1>
+<p class="rise" style="margin: 0; max-width: 46ch; font-size: 20px; line-height: 1.55; color: #3A3A3A; animation-delay: 0.35s">Communication Design student interested in graphic design, visual identity, packaging and social media. I enjoy turning ideas into clear, thoughtful visual communication.</p>
+<div class="rise" style="display: flex; align-items: center; gap: 10px; font-size: 18px; animation-delay: 0.45s">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+<span>Mumbai, India</span>
+</div>
+<div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; animation-delay: 0.55s">
+<a class="btn" href="#work" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; background: #2B2B2B; color: #F7F4EE; font-weight: 500; font-size: 16px; border-radius: 999px">See my work</a>
+<a class="navlink" href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 12px; font-weight: 500; font-size: 16px">Get in touch</a>
+</div>
+</div>
+
+<div class="pop" style="flex: 0 1 600px; min-width: 0; max-width: 100%; margin: 0 auto">
+<span style="display: inline-block; font-family: 'Gaegu', cursive; font-weight: 700; font-size: 26px; line-height: 1.1; text-transform: uppercase; letter-spacing: 0.04em; transform: rotate(-6deg); margin: 0 0 12px 8px">Hello!<br>I'm Riddhi</span>
+<div style="display: flex; align-items: center">
+<div style="position: relative; flex: 0 0 72%; min-width: 0">
+<img src="./assets/6b459afea33b4178454deb6fbb5785ac.png" alt="Portrait of Riddhi Gupta" style="display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%); mask-image: linear-gradient(to bottom, #000 78%, transparent 100%)">
+<svg viewBox="0 0 100 77" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none" aria-hidden="true">
+<g class="burst" stroke="#C27565" stroke-width="1.4" stroke-linecap="round">
+<line x1="66" y1="5" x2="72" y2="8"></line>
+<line x1="68" y1="13" x2="76" y2="14"></line>
+<line x1="66" y1="21" x2="72" y2="26"></line>
+</g>
+</svg>
+</div>
+<p style="position: relative; flex: 1 1 0; min-width: 0; margin: 0 0 0 -12%; font-family: 'Gaegu', cursive; font-weight: 700; font-size: clamp(17px, 1.8vw, 24px); line-height: 1.15; text-transform: uppercase; letter-spacing: 0.04em; color: #2B2B2B; transform: rotate(-5deg)">Turning ideas into clear visual communication</p>
+</div>
+</div>
+</section>
+
+<div style="width: 100%; overflow: hidden">
+<svg class="slideup" viewBox="0 0 1440 160" preserveAspectRatio="none" style="display: block; width: 100%; height: 140px" aria-hidden="true">
+<path d="M0 160 L0 120 L90 104 L180 118 L300 70 L340 82 L420 50 L470 66 L560 40 L640 74 L760 56 L860 96 L980 80 L1100 110 L1220 90 L1340 112 L1440 100 L1440 160 Z" fill="#8C8C8C"></path>
+<path d="M0 160 L0 140 L60 132 L140 146 L260 138 L380 150 L520 142 L700 152 L900 144 L1060 150 L1180 128 L1260 118 L1340 126 L1440 110 L1440 160 Z" fill="#2B2B2B"></path>
+</svg>
+</div>
+</div>
+
+<div class="marquee-band" style="background: #2B2B2B; color: #F7F4EE; overflow: hidden; padding: 6px 0 22px" aria-hidden="true">
+<div class="marquee-track" id="marquee"></div>
+</div>
+
+<section id="work" style="background: #F3E1EF; display: flex; flex-direction: column; align-items: center">
+<div style="width: 100%; max-width: 1240px; box-sizing: border-box; padding: 72px 24px 96px; display: flex; flex-direction: column; gap: 40px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.01em">A selection of my work</h2>
+<p style="margin: 0; max-width: 56ch; font-size: 18px; line-height: 1.5; color: #4A3A47">A collection of visual identities, packaging, campaigns and creative explorations. Click a project to view it larger.</p>
+</div>
+<div id="projects" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 56px 32px"></div>
+</div>
+</section>
+
+<section id="about" style="background: #FCE6E6; color: #3D1534; display: flex; flex-direction: column; align-items: center">
+<div style="width: 100%; max-width: 1240px; box-sizing: border-box; padding: 88px 24px 96px; display: flex; flex-direction: column; gap: 48px">
+<h2 class="reveal" style="margin: 0; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.01em; color: #2B2B2B">About me</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 56px 96px; align-items: flex-start">
+
+<div class="reveal" style="flex: 1 1 300px; max-width: 400px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<p style="margin: 0; font-size: 19px; line-height: 1.6">Communication Design student interested in graphic design, visual identity, packaging and social media. I enjoy turning ideas into clear, thoughtful visual communication.</p>
+<div style="border-top: 1px solid #E8C9C9; padding-top: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #6B5160">Contact</h3>
+<div style="font-size: 17px; line-height: 1.65; overflow-wrap: anywhere">
+<div>Email – <a href="mailto:riddhi.gupta284@gmail.com" style="text-decoration: underline; text-underline-offset: 3px; color: #3D1534">riddhi.gupta284@gmail.com</a></div>
+<div>Location – Mumbai, India</div>
+<div>LinkedIn – <a href="https://in.linkedin.com/in/riddhi-gupta-3b2430353" style="text-decoration: underline; text-underline-offset: 3px; color: #3D1534">in.linkedin.com/in/riddhi-gupta-3b2430353</a></div>
+</div>
+</div>
+<div style="border-top: 1px solid #E8C9C9; padding-top: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #6B5160">Tools &amp; skills</h3>
+<div style="font-size: 17px; line-height: 1.65">Adobe Photoshop<br>Adobe Illustrator<br>Adobe InDesign<br>Figma<br>Canva</div>
+<div style="font-size: 17px; line-height: 1.65; margin-top: 8px">Visual identity &amp; branding<br>Packaging design<br>Social media design<br>Typography &amp; layout</div>
+</div>
+</div>
+
+<div style="flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 36px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #6B5160">Education</h3>
+<p style="margin: 0; font-size: 28px; line-height: 1.25; color: #2B2B2B">Bachelor of Design in Communication Design</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Atlas SkillTech University ISDI, Mumbai<br>Expected graduation: 2029<br>Specialisation – Communication Design</p>
+</div>
+<div class="reveal" style="border-top: 1px solid #E8C9C9; padding-top: 32px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #6B5160">Experience</h3>
+<p style="margin: 0; font-size: 28px; line-height: 1.25; color: #2B2B2B">Social Media Intern – GEMA Education Technology Private Limited</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Developed social media concepts and visual content to support engaging, consistent brand communication.</p>
+</div>
+<div class="reveal" style="border-top: 1px solid #E8C9C9; padding-top: 32px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #6B5160">Volunteering</h3>
+<p style="margin: 0; font-size: 28px; line-height: 1.25; color: #2B2B2B">Graphic Design Volunteer – Kashmiriyat Foundation</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Created social-impact communication focused on education, menstrual health and women's empowerment.</p>
+</div>
+<div class="reveal" style="border-top: 1px solid #E8C9C9; padding-top: 32px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #6B5160">Strengths</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Visual storytelling · Layout &amp; typography · Creative research</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" style="background: #7E3166; color: #FFFFFF; display: flex; flex-direction: column; align-items: center">
+<div style="width: 100%; max-width: 1240px; box-sizing: border-box; padding: 64px 24px 40px; display: flex; flex-direction: column; gap: 28px">
+<span style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase">Let's connect</span>
+<h2 class="reveal" style="margin: 0; max-width: 26ch; font-weight: 700; font-size: clamp(26px, 3.2vw, 40px); line-height: 1.2; letter-spacing: -0.01em">Have a project in mind? Let's make something meaningful.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center">
+<a href="mailto:riddhi.gupta284@gmail.com" style="color: #FFFFFF; font-weight: 700; font-size: clamp(18px, 2.4vw, 24px); text-decoration: underline; text-underline-offset: 6px; overflow-wrap: anywhere">riddhi.gupta284@gmail.com</a>
+<button type="button" class="chip" id="copyEmailBtn" aria-live="polite" style="min-height: 44px; padding: 0 20px; border: 1px solid #FFFFFF; border-radius: 999px; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Copy email</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.3)">
+<span style="font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase">© 2026 Riddhi Gupta</span>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase">
+<a class="navlink" href="https://in.linkedin.com/in/riddhi-gupta-3b2430353" style="color: #FFFFFF">LinkedIn</a>
+<a class="navlink" href="#top" style="color: #FFFFFF">Back to top</a>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" style="display:none" class="modal-backdrop">
+<button type="button" aria-label="Close" id="modalCloseBackdrop" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(34, 18, 30, 0.86); cursor: pointer"></button>
+<div class="modal-panel">
+<img id="modalImg" src="" alt="" style="display: block; max-width: 100%; max-height: 68vh; border-radius: 12px;">
+<div style="text-align: center; color: #FFFFFF">
+<div id="modalTitle" style="font-size: 26px; font-weight: 700"></div>
+<div id="modalKind" style="font-size: 16px; opacity: 0.85"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<button type="button" class="chip" id="modalPrev" style="min-height: 44px; padding: 0 22px; border: 1px solid #FFFFFF; border-radius: 999px; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Previous</button>
+<button type="button" class="chip" id="modalClose" style="min-height: 44px; padding: 0 22px; border: 1px solid #FFFFFF; border-radius: 999px; background: #FFFFFF; color: #2B2B2B; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Close</button>
+<button type="button" class="chip" id="modalNext" style="min-height: 44px; padding: 0 22px; border: 1px solid #FFFFFF; border-radius: 999px; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer">Next</button>
+</div>
+</div>
+</div>
+
+<script>
+const projects = [
+  { title: 'After Hours Weekend', kind: 'Event poster · Typography & art direction', src: './assets/74439f72ce5d2b5b7df2ea09a35868cd.png', alt: 'Purple event poster with a glossy music note and stage lights', fit: 'contain', tint: '#E9C4E2' },
+  { title: 'Sepoy & Co.', kind: 'Product photography · Beverage campaign', src: './assets/fdcaa1ada4af4b4914dae10cbcd35e88.png', alt: 'Two lemonade bottles with strawberries on a purple backdrop', fit: 'cover', tint: '#5B3BA0' },
+  { title: 'Strikers Cookie', kind: 'Packaging design', src: './assets/d8803d21299200f1b7acefd0eb7181cf.png', alt: 'Orange and green cookie boxes with cartoon faces', fit: 'cover', tint: '#EEECE8' },
+  { title: 'Diet Coke Durga Puja Edition', kind: 'Packaging design · Festive edition', src: './assets/81fc0df9c3247d42ebc7d714f30d2231.png', alt: 'Silver can with a red Durga illustration', fit: 'cover', tint: '#F6F5F3' },
+];
+const n = projects.length;
+let sel = -1;
+
+const projectsEl = document.getElementById('projects');
+projects.forEach((p, i) => {
+  const wrap = document.createElement('div');
+  wrap.className = 'reveal';
+  wrap.style.cssText = 'display:flex;flex-direction:column;gap:16px;min-width:0';
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'tile';
+  btn.setAttribute('aria-label', 'View ' + p.title + ' larger');
+  btn.style.background = p.tint;
+  btn.innerHTML = '<img src="' + p.src + '" alt="' + p.alt + '" style="display:block;width:100%;height:100%;object-fit:' + p.fit + '"><span class="view">View</span>';
+  btn.addEventListener('click', () => openModal(i));
+  const info = document.createElement('div');
+  info.style.cssText = 'display:flex;flex-direction:column;gap:4px';
+  info.innerHTML = '<h3 style="margin:0;font-weight:700;font-size:26px;letter-spacing:-0.005em">' + p.title + '</h3><p style="margin:0;font-size:16px;color:#4A3A47">' + p.kind + '</p>';
+  wrap.appendChild(btn);
+  wrap.appendChild(info);
+  projectsEl.appendChild(wrap);
+});
+
+// Marquee
+const skills = ['Visual identity', 'Packaging design', 'Social media design', 'Typography & layout'];
+const marqueeItems = [...skills, ...skills, ...skills, ...skills];
+const marqueeEl = document.getElementById('marquee');
+marqueeItems.forEach(label => {
+  const d = document.createElement('div');
+  d.style.cssText = 'display:flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;font-size:clamp(20px,2.4vw,30px);font-weight:500;letter-spacing:0.04em;text-transform:uppercase';
+  d.innerHTML = '<span>' + label + '</span><span style="display:block;width:10px;height:10px;border-radius:50%;background:#E3A798"></span>';
+  marqueeEl.appendChild(d);
+});
+
+// Modal
+const modal = document.getElementById('modal');
+const modalImg = document.getElementById('modalImg');
+const modalTitle = document.getElementById('modalTitle');
+const modalKind = document.getElementById('modalKind');
+function renderModal() {
+  const p = projects[sel >= 0 ? sel : 0];
+  modalImg.src = p.src;
+  modalImg.alt = p.alt;
+  modalImg.style.background = p.tint;
+  modalTitle.textContent = p.title;
+  modalKind.textContent = p.kind;
+}
+function openModal(i) { sel = i; renderModal(); modal.style.display = 'flex'; }
+function closeModal() { sel = -1; modal.style.display = 'none'; }
+function next() { sel = (sel + 1) % n; renderModal(); }
+function prev() { sel = (sel - 1 + n) % n; renderModal(); }
+document.getElementById('modalCloseBackdrop').addEventListener('click', closeModal);
+document.getElementById('modalClose').addEventListener('click', closeModal);
+document.getElementById('modalNext').addEventListener('click', next);
+document.getElementById('modalPrev').addEventListener('click', prev);
+document.addEventListener('keydown', e => { if (modal.style.display !== 'none') { if (e.key === 'Escape') closeModal(); if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') prev(); } });
+
+// Copy email
+const copyBtn = document.getElementById('copyEmailBtn');
+copyBtn.addEventListener('click', () => {
+  const done = () => { copyBtn.textContent = 'Copied'; setTimeout(() => copyBtn.textContent = 'Copy email', 2000); };
+  const fail = () => { copyBtn.textContent = 'Select the email to copy'; setTimeout(() => copyBtn.textContent = 'Copy email', 3000); };
+  try { navigator.clipboard.writeText('riddhi.gupta284@gmail.com').then(done, fail); } catch (e) { fail(); }
+});
+</script>
+</body>
+</html>
